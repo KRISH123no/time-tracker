@@ -1,6 +1,6 @@
-# tally
+# time-tracker
 
-[![CI](https://github.com/KRISH123no/tally/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/tally/actions/workflows/ci.yml)
+[![CI](https://github.com/KRISH123no/time-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/KRISH123no/time-tracker/actions/workflows/ci.yml)
 
 ![a day's report: hours by category, by app and by project, a timeline of the day, and focus statistics](assets/demo.svg)
 
